@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+{% block content %}
+<h1>Verify OTP</h1>
+<p>We sent an OTP to <strong>{{ phone }}</strong>. It expires in <strong>{{ seconds_left }}</strong> seconds.</p>
+<form method="post" class="card">
+<label>Enter 6-digit OTP</label>
+<input type="text" name="otp" maxlength="6" pattern="\d{6}" placeholder="••••••" required>
+<div class="row">
+<button type="submit">Verify</button>
+<a class="link" href="{{ url_for('resend') }}">Resend OTP</a>
+</div>
+</form>
+{% endblock %}

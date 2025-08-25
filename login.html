@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+{% block content %}
+<h1>Login</h1>
+<p>Enter your phone number to receive a 6-digit OTP. Use E.164 format, e.g., <code>+911234567890</code>.</p>
+<form method="post" class="card">
+<label>Phone</label>
+<input type="tel" name="phone" placeholder="+911234567890" required>
+<button type="submit">Send OTP</button>
+</form>
+{% endblock %}
